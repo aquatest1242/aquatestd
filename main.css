@@ -125,7 +125,7 @@ main .main__welcome h1{
 }
 
 .about__left p{
-			margin: 30 px 0 50 px 0;
+			margin: 30px 0 50px 0;
 			color: black;
 			padding-bottom: 5px;
 			font-size: 27px;
@@ -198,7 +198,7 @@ hr{
 
 	text-transform: uppercase;
 	color: white;
-	font-weight: 800px;
+	font-weight: 800;
 	font-size: 24px;
 	cursor: pointer;
 	margin-top: 20px;
@@ -229,7 +229,7 @@ hr{
 		margin-left: 20%;
 	}
 }
-@media screen and (max-width: 1105x){
+@media screen and (max-width: 1105px){
 	nav{
 		margin-left: 10%;
 	}
@@ -243,7 +243,7 @@ hr{
 		float: right;
 		margin-top: -17px;
 		display: block;
-		colorl: white;
+		color: white;
 		font-size: 25px;
 	}
 	nav{
